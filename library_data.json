@@ -1,0 +1,59 @@
+{
+    "users": {
+        "sfs": {
+            "password": "sfff",
+            "name": "aff"
+        }
+    },
+    "books": {
+        "B001": {
+            "title": "The Pragmatic Programmer",
+            "author": "Hunt & Thomas",
+            "genre": "Technology",
+            "available": true
+        },
+        "B002": {
+            "title": "Clean Code",
+            "author": "Robert C. Martin",
+            "genre": "Technology",
+            "available": true
+        },
+        "B003": {
+            "title": "Atomic Habits",
+            "author": "James Clear",
+            "genre": "Self-Help",
+            "available": true
+        },
+        "B004": {
+            "title": "Sapiens",
+            "author": "Yuval Noah Harari",
+            "genre": "History",
+            "available": true
+        },
+        "B005": {
+            "title": "Deep Work",
+            "author": "Cal Newport",
+            "genre": "Self-Help",
+            "available": true
+        },
+        "B006": {
+            "title": "The Alchemist",
+            "author": "Paulo Coelho",
+            "genre": "Fiction",
+            "available": true
+        },
+        "B007": {
+            "title": "1984",
+            "author": "George Orwell",
+            "genre": "Fiction",
+            "available": true
+        },
+        "B008": {
+            "title": "Introduction to Algorithms",
+            "author": "CLRS",
+            "genre": "Technology",
+            "available": true
+        }
+    },
+    "borrowed": []
+}
