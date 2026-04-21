@@ -40,12 +40,6 @@ This project was built as a college desktop software project using only Python's
   - Filter by active borrows only
   - Color-coded: Active (amber), Overdue (red), Returned (grey)
 
----
-
-## 🖥️ Screenshots
-
-> _Add screenshots of your app here after running it._
-> Suggested: Login screen, Book catalog, My Borrows panel, Admin dashboard.
 
 ---
 
@@ -100,17 +94,18 @@ python library.py
 ---
 
 ## 📁 Project Structure
+```bash
 smart-library-management-system/
 │
 ├── library.py # Main application (single file)
 ├── library_data.json # Auto-generated data file (created on first run)
 └── README.md # Project documentation
-
+```
 
 ---
 
 ## 📖 How It Works
-
+```bash
 1.  Launch library.py
     │
     ▼
@@ -134,7 +129,7 @@ smart-library-management-system/
     Add Books
     View All Records
     Monitor Overdue
-
+```
 
 ---
 
